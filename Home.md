@@ -40,7 +40,6 @@ GitHub have been installed and the version was checked.
 
 ![image](https://github.com/SriVaishnaviKumaran/7376222it259/assets/142922506/c47d1e7d-15c4-4586-9110-a3c343aa3e59)
 
-
 Downloaded MongoDB compass 
 
 db.createCollection("first_collection_7376222IT259");

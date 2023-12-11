@@ -57,6 +57,16 @@ CRUD-Create Read Update Delete
 
 ![image](https://github.com/SriVaishnaviKumaran/7376222it259/assets/142922506/c1499486-293b-4275-9921-2f303966a7a4)
 
+mongoose
+
+![image](https://github.com/SriVaishnaviKumaran/7376222it259/assets/142922506/7ebdc91e-846a-485d-ac67-9702bae83477)
+
+Output:
+
+![image](https://github.com/SriVaishnaviKumaran/7376222it259/assets/142922506/603cee8b-76f0-4216-b6b4-75271be3ed60)
+
+
+
 
 
 

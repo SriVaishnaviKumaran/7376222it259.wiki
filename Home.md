@@ -41,4 +41,24 @@ GitHub installed
 ![image](https://github.com/SriVaishnaviKumaran/7376222it259/assets/142922506/c47d1e7d-15c4-4586-9110-a3c343aa3e59)
 
 
+MongoDB compass
+
+db.createCollection("first_collection_7376222IT259");
+
+![image](https://github.com/SriVaishnaviKumaran/7376222it259/assets/142922506/f612216c-f9e6-4926-9f33-652b5ecb29e5)
+
+db.first_collection_7376222IT259.insertOne({name:"Sri Vaishnavi",Reg_number:"7376222IT259});
+
+![image](https://github.com/SriVaishnaviKumaran/7376222it259/assets/142922506/7721b394-960a-43c0-bede-fe4ac57558ab)
+
+![image](https://github.com/SriVaishnaviKumaran/7376222it259/assets/142922506/39e5ce41-8be6-4315-b1f8-bfc182972e0d)
+
+CRUD-Create Read Update Delete
+
+![image](https://github.com/SriVaishnaviKumaran/7376222it259/assets/142922506/c1499486-293b-4275-9921-2f303966a7a4)
+
+
+
+
+
 

@@ -41,7 +41,7 @@ GitHub installed
 ![image](https://github.com/SriVaishnaviKumaran/7376222it259/assets/142922506/c47d1e7d-15c4-4586-9110-a3c343aa3e59)
 
 
-MongoDB compass
+Downloaded MongoDB compass 
 
 db.createCollection("first_collection_7376222IT259");
 
@@ -65,6 +65,19 @@ Output:
 
 ![image](https://github.com/SriVaishnaviKumaran/7376222it259/assets/142922506/603cee8b-76f0-4216-b6b4-75271be3ed60)
 
+connected to the database
+
+![image](https://github.com/SriVaishnaviKumaran/7376222it259/assets/142922506/8de3dd0e-2d6c-41bb-9a16-a4fc89115794)
+
+postman app was downloaded and connected with mongodb
+
+![image](https://github.com/SriVaishnaviKumaran/7376222it259/assets/142922506/b5afc881-4d4a-40ea-a4cc-6273e29cb256)
+
+![image](https://github.com/SriVaishnaviKumaran/7376222it259/assets/142922506/fb893b5c-0f93-408d-be91-effde4cda27e)
+
+Final Output:
+
+![image](https://github.com/SriVaishnaviKumaran/7376222it259/assets/142922506/2b84881a-9796-40f5-abfa-728dce0ead52)
 
 
 
